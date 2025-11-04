@@ -1,0 +1,26 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+
+# Environment
+env/
+venv/
+*.env
+
+# Output
+output/
+*.csv
+*.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# VS Code
+.vscode/
